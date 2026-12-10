@@ -74,8 +74,53 @@
           </div>
         </div>
         <div class="hero__art">
-          <img src="assets/logo-crop.png" alt="Helix spiral shell logo" width="512" height="512">
-          <span class="hero__dot" aria-hidden="true"></span>
+          <!-- Line illustration in the banner's style: a leafy stem with a drop of snail slime. -->
+          <svg class="hero__svg" viewBox="0 0 480 480" role="img" aria-labelledby="hero-art-title">
+            <title id="hero-art-title">Line drawing of a leafy stem with a drop of snail slime</title>
+
+            <!-- soft background lines, like the banner -->
+            <g class="soft">
+              <circle class="draw" pathLength="1" cx="240" cy="240" r="205"/>
+              <path class="draw" pathLength="1" d="M28 318 C 110 268, 168 430, 300 446 S 452 392, 474 300"/>
+              <path class="draw" pathLength="1" d="M292 14 C 330 62, 412 76, 470 26"/>
+            </g>
+
+            <!-- stem -->
+            <g class="ink">
+              <path class="draw" pathLength="1" d="M120 410 C 180 330, 220 260, 250 190 S 300 100, 340 70"/>
+
+              <!-- leaves (base at the stem, tip outward) -->
+              <g transform="translate(161 352) rotate(-15) scale(1.2)">
+                <path class="draw" pathLength="1" d="M0 0 C 25 -35, 75 -45, 100 -20 C 70 5, 25 15, 0 0 Z"/>
+                <path class="draw" pathLength="1" d="M0 0 Q 50 -18 100 -20"/>
+              </g>
+              <g transform="translate(196 296) rotate(-150) scale(1.1)">
+                <path class="draw" pathLength="1" d="M0 0 C 25 -35, 75 -45, 100 -20 C 70 5, 25 15, 0 0 Z"/>
+                <path class="draw" pathLength="1" d="M0 0 Q 50 -18 100 -20"/>
+              </g>
+              <g transform="translate(226 243) rotate(-25) scale(1)">
+                <path class="draw" pathLength="1" d="M0 0 C 25 -35, 75 -45, 100 -20 C 70 5, 25 15, 0 0 Z"/>
+                <path class="draw" pathLength="1" d="M0 0 Q 50 -18 100 -20"/>
+              </g>
+              <g transform="translate(250 190) rotate(-158) scale(.9)">
+                <path class="draw" pathLength="1" d="M0 0 C 25 -35, 75 -45, 100 -20 C 70 5, 25 15, 0 0 Z"/>
+                <path class="draw" pathLength="1" d="M0 0 Q 50 -18 100 -20"/>
+              </g>
+              <g transform="translate(291 115) rotate(-38) scale(.75)">
+                <path class="draw" pathLength="1" d="M0 0 C 25 -35, 75 -45, 100 -20 C 70 5, 25 15, 0 0 Z"/>
+                <path class="draw" pathLength="1" d="M0 0 Q 50 -18 100 -20"/>
+              </g>
+
+              <!-- drop of slime falling from the lowest leaf -->
+              <g transform="translate(262 330)">
+                <path class="draw" pathLength="1" d="M0 -16 C 4 -8, 9 -3, 9 3 A 9 9 0 0 1 -9 3 C -9 -3, -4 -8, 0 -16 Z"/>
+              </g>
+              <path class="draw" pathLength="1" d="M330 343.6 C 339.6 362.8, 351.6 374.8, 351.6 389.2 A 21.6 21.6 0 0 1 308.4 389.2 C 308.4 374.8, 320.4 362.8, 330 343.6 Z"/>
+              <path class="draw thin" pathLength="1" d="M319.2 386.8 A 12 12 0 0 0 327.6 398.8"/>
+            </g>
+
+            <circle class="accent" cx="398" cy="118" r="9"/>
+          </svg>
         </div>
       </div>
     </section>
@@ -285,7 +330,7 @@
           </form>
 
           <div class="form__thanks" id="form-thanks" hidden tabindex="-1">
-            <img src="assets/logo-crop.png" alt="" width="56" height="56">
+            <svg class="thanks__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M15 25l6 6 12-13"/></svg>
             <h3>Thank you!</h3>
             <p>Your message is noted. We will get back to you soon.</p>
           </div>
